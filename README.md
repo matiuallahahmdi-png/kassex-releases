@@ -1,0 +1,2 @@
+# kassex-releases
+KasseX updates
